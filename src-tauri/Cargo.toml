@@ -1,6 +1,6 @@
 [package]
 name = "propositum_formarum"
-version = "1.0.0"
+version = "1.0.1"
 description = "A Digital Asset Manager for artists"
 authors = ["jeovabastos"]
 edition = "2021"
